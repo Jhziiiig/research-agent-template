@@ -5,7 +5,7 @@ description: Review research code, experiment evidence, or explanatory Markdown 
 
 # Review Research Work
 
-Read the active task, relevant plan section, actual diff, executed commands, saved outputs, and only the linked history needed to assess the work. Follow `workflow/REVIEW.md` and `workflow/WRITING.md`.
+Read the active task, relevant plan section, actual diff, executed commands, saved outputs, and only the linked history needed to assess the work. Follow `workflow/REVIEW.md` and `workflow/WRITING.md`. For manuscripts apply `workflow/PAPER_WRITING.md`, verify each claim against the comparison that produced it, check protected source against the agreed version, and inspect the requested preview.
 
 Review in this order:
 
