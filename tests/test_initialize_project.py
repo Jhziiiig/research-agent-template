@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import importlib.util
+import json
 import tempfile
 import unittest
 from pathlib import Path
@@ -28,6 +29,7 @@ class InitializeProjectTests(unittest.TestCase):
             (root / "PROJECT.md").write_text(
                 "{{PROJECT_NAME}}\n{{PROJECT_PURPOSE}}\nYYYY-MM-DD\n", encoding="utf-8"
             )
+            (root / "VERSION").write_text("1.2.3\n", encoding="utf-8")
             changed = initializer.initialize(
                 root,
                 {"name": "Example", "purpose": "Test a method", "owner": "Team"},
@@ -38,7 +40,8 @@ class InitializeProjectTests(unittest.TestCase):
             self.assertIn("Example", text)
             self.assertIn("Test a method", text)
             self.assertNotIn("{{", text)
-            self.assertTrue((root / ".template-initialized.json").is_file())
+            marker = json.loads((root / ".template-initialized.json").read_text(encoding="utf-8"))
+            self.assertEqual(marker["template_version"], "1.2.3")
 
     def test_refuses_second_initialization_without_force(self):
         with tempfile.TemporaryDirectory() as directory:
