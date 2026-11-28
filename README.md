@@ -14,7 +14,7 @@ Long research conversations often drift. A task begins with question A, a proble
 
 This template addresses those failures with:
 
-- **One active task:** `work/ACTIVE_TASK.md` is the only place where current execution scope is authorized.
+- **One active task:** `work/ACTIVE_TASK.md` records the scope the researcher authorized.
 - **A return rule for detours:** every side investigation must name its parent question, limit, stop condition, and return point.
 - **Two separate loops:** agents may repeat implementation and verification, while changes to the scientific question stop at a human decision gate.
 - **Evidence before completion:** planned work, executed checks, observations, interpretations, and decisions remain distinct.
@@ -40,7 +40,9 @@ This template addresses those failures with:
 │   ├── OPERATING_MODEL.md            Execution loop, research loop, and detour rules
 │   ├── PROCESS_MAP.md                Detailed approval, exception, and information-flow diagrams
 │   ├── REVIEW.md                     Code, document, and experiment review requirements
-│   └── WRITING.md                    Concrete-language and controlled-term rules
+│   ├── WRITING.md                    Concrete-language and controlled-term rules
+│   └── PAPER_WRITING.md              Writing and revising a scientific argument
+├── examples/                         Two runnable, entirely fictional worked tasks
 ├── templates/
 │   ├── experiment/PLAN.md            Experiment contract
 │   ├── experiment/RESULTS.md         Evidence and interpretation record
@@ -113,13 +115,23 @@ For substantial work:
 
 1. Define one task in `work/ACTIVE_TASK.md`.
 2. Approve its scope, expected evidence, stop conditions, and decision gate.
-3. Let the agent implement, verify, repair mechanical failures, and re-verify.
+3. Complete the agreed comparisons, controls, and confirmation. Repair recoverable failures and verify coverage against the plan.
 4. Put unrelated discoveries in `work/BACKLOG.md`.
 5. Store experiment evidence under `experiments/<ID>/` when applicable.
 6. Create a review packet under `reviews/`.
 7. Make the scientific decision, record it in `memory/DECISIONS.md`, and only then authorize the next task.
 
 Codex users can explicitly invoke `$research-task` for execution and `$research-review` for review. Automatic skill discovery depends on the Codex environment; the root `AGENTS.md` remains the primary entry point.
+
+## Start from the task in front of you
+
+| Request | What to open | What to return |
+| --- | --- | --- |
+| Explain a model observation | [Experiment plan](templates/experiment/PLAN.md) and [worked model comparison](examples/model-check.md) | One identified decision, aligned truth, a distinguishing control, and the fixed comparison on fresh units. |
+| Write or revise a paper | [Manuscript guide](workflow/PAPER_WRITING.md) and [worked section edit](examples/manuscript-edit.md) | A readable argument at the level of the evidence, a scoped source diff, and a check of the reader's view. |
+| Resume an interrupted run | [Operating model](workflow/OPERATING_MODEL.md) and [results record](templates/experiment/RESULTS.md) | Verified completed units, any missing outputs, repairs, and the return point. |
+
+Both examples include executable checks. Run them with `python3 -m doctest examples/model-check.md examples/manuscript-edit.md`.
 
 ## What the template does not do
 

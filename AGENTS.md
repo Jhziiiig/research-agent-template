@@ -19,13 +19,13 @@ Read historical decisions, experiments, and workflow references only when they a
 
 ## One active task
 
-Only `work/ACTIVE_TASK.md` authorizes current execution. Do not start a backlog item, a later plan phase, or a new scientific comparison unless the user activates it.
+Record the researcher's current authorization in `work/ACTIVE_TASK.md`. An explicit request can approve a comparison, its direct control, and its confirmation together. Carry those steps through to evidence and a disposition. A backlog entry or an unfilled task template gives no authority to run a new study.
 
 Within an approved task, repeat implementation, verification, repair, and re-verification as needed. Stop at the task's scientific decision gate.
 
 Classify discoveries as:
 
-- **Blocking:** the active result cannot be trusted until it is resolved. Pause affected work and report it.
+- **Blocking:** the active result cannot be trusted until it is resolved. Repair a recoverable cause within the agreed scope and recheck. Pause the affected step when resolution needs a new decision or access.
 - **Bounded diagnostic:** a limited check can explain a surprising result without changing the research question. Record its parent, limit, stop condition, and return point before running it.
 - **Backlog:** useful but not required for the active task. Record it in `work/BACKLOG.md`; do not execute it now.
 
@@ -45,7 +45,7 @@ Before calling substantial work complete, create a concise review packet using `
 
 Use existing project terms when possible. When a new term is necessary, first explain the concrete operation or observation with existing words, then introduce the term as shorthand. Record stable project terms in `glossary/TERMS.md`.
 
-Read `workflow/REVIEW.md` for reviews and `workflow/WRITING.md` for substantive explanations. Use `$research-review` when available.
+Read `workflow/REVIEW.md` for reviews and `workflow/WRITING.md` for substantive explanations. For manuscript drafts, revisions, and manuscript review, follow [Writing a research paper](workflow/PAPER_WRITING.md) and the author's guide named in `PROJECT.md`. Establish the approved source and editable passages before changing prose. Use `$research-review` when available.
 
 ## Durable state
 
