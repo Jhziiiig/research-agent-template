@@ -35,6 +35,10 @@ def initialize(root: Path, values: dict[str, str], force: bool = False) -> list[
             f"{marker.name} already exists; use --force only when reapplying these fields is intended"
         )
 
+    version_path = root / "VERSION"
+    if not version_path.exists():
+        version_path = repository_root() / "VERSION"
+    template_version = version_path.read_text(encoding="utf-8").strip()
     changed: list[Path] = []
     replacements = {token: values[key] for token, key in TOKENS.items()}
     replacements["YYYY-MM-DD"] = dt.date.today().isoformat()
@@ -52,7 +56,7 @@ def initialize(root: Path, values: dict[str, str], force: bool = False) -> list[
         json.dumps(
             {
                 "template": "research-agent-template",
-                "template_version": "0.1.0",
+                "template_version": template_version,
                 "initialized_on": dt.date.today().isoformat(),
                 **values,
             },

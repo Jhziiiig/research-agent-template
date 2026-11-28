@@ -22,6 +22,7 @@ REQUIRED_FILES = (
     "workflow/PROCESS_MAP.md",
     "workflow/REVIEW.md",
     "workflow/WRITING.md",
+    "workflow/PAPER_WRITING.md",
     "templates/REVIEW_PACKET.md",
     "templates/DECISION.md",
     ".agents/skills/research-task/SKILL.md",
