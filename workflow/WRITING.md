@@ -43,3 +43,7 @@ Before handoff, the short explanation should let a reader answer without opening
 - What decision is required next?
 
 If the explanation does not answer these questions, revise the explanation before adding more terminology.
+
+## Manuscripts
+
+For a paper, follow [Writing a research paper](PAPER_WRITING.md). It covers naming a measured quantity, connecting sentences, giving each paragraph a question, section roles, contribution claims, and a reverse reading from conclusion to evidence. Apply the author's own guide where supplied.

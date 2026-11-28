@@ -37,7 +37,7 @@ flowchart LR
     classDef agent fill:#F4F7FA,stroke:#6B7F91,color:#243746,stroke-width:2px;
 ```
 
-Gate 2 interrupts stage 3 only for a blocker or scope change. Gate 4 applies only before an external release. After stage 4, the project either waits or returns to stage 2 with another approved task.
+Record existing authorization at Gate 1, including agreed controls, retries, and confirmation. Gate 2 interrupts stage 3 when a blocker needs new access or a scientific decision, or when the scope would change. Gate 4 applies only before an external release. After stage 4, the project either waits or returns to stage 2 with another approved task.
 
 ### Phase A — define the project and authorize one task
 
@@ -64,7 +64,7 @@ flowchart TB
 ```mermaid
 %%{init: {"theme":"base","themeVariables":{"fontFamily":"Arial, sans-serif","fontSize":"16px","lineColor":"#64748B"},"flowchart":{"curve":"linear","nodeSpacing":28,"rankSpacing":40,"htmlLabels":true}}}%%
 flowchart TB
-    Run[Execute only ACTIVE_TASK.md]:::agent --> Check[Run specified checks<br/>inspect saved outputs]:::agent
+    Run[Run authorized comparison and control]:::agent --> Check[Apply fixed confirmation rule if planned<br/>verify coverage and saved outputs]:::agent
     Check --> Failure{Mechanical failure?}:::decision
     Failure -- Yes --> Repair[Repair without changing<br/>the scientific question]:::agent
     Repair --> Check

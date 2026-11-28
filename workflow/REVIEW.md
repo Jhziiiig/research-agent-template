@@ -51,3 +51,15 @@ Check:
 ## Review independence
 
 Call a review independent only when a separate reviewer or agent receives the task requirements and raw evidence without being given the implementer's intended conclusion, and does not modify the reviewed work during that pass. Otherwise label it self-review or non-independent review.
+
+## Review a manuscript or a literature-based claim
+
+Start from the agreed source version, editable range, and requested destination. Use [Writing a research paper](PAPER_WRITING.md). Check the strongest sentence against its evidence and then trace the surrounding paragraph transitions. Compare protected source text exactly when the author requires it. Inspect heading levels, references, change markings, and captions in the destination preview. Record which checks actually ran.
+
+For an example literature note, see [the published comparison in the manuscript guide](PAPER_WRITING.md#3-make-the-next-sentence-follow-from-the-last). It separates the authors' data, the proposed explanation, and what another project would have to measure.
+
+For a cited mechanism, record the original source and page, figure, or table, the population and actual measurement, the authors' observation, and the inference the current study adds. For a proposal, identify the proposed prediction and the direct comparison that could support or weaken it. When claiming a measured signal explains a model output and relates to an outcome, review both associations on corresponding units.
+
+## Review an adopted implementation
+
+For a reusable method, trace one input from the project's normal entry point to its output. Check units, interface compatibility, saved-model reload, error recovery, and old inputs where relevant. Once a prototype has been accepted for integration, verify its behavior through the shared pipeline and link the prior result. Record any change of interface or approved plan and the version it supersedes.
