@@ -10,7 +10,7 @@ Status: empty
 
 ## Question in ordinary language
 
-No task is active.
+No task is active. When activated, name the specific observation or reader question and the decision the answer would inform.
 
 ## Why this task is next
 
@@ -50,8 +50,8 @@ Not applicable.
 
 ## Detour budget
 
-- Blocking issue rule: report and pause affected work.
-- Maximum bounded diagnostics: 0
+- Repair a recoverable blocker within the authorized scope. Record any part that needs a new decision.
+- Maximum extra diagnostics: 0 while empty. When activating, record the approved limit for detours. Put controls and confirmation already requested under Verification and evidence.
 - Each diagnostic must record its parent, limit, stop condition, and return point.
 
 ## Completion conditions
