@@ -53,3 +53,11 @@ Explain why this follows from the evidence.
 ## Suggested next task
 
 A suggestion only; not authorized until activated by the human.
+
+## For a manuscript change or a handoff, when applicable
+
+- Approved source version and location, authorized edit, protected ranges, and change-marking convention:
+- Sentence or caption making the strongest claim and the comparison that supports it:
+- Source diff and protected-text check:
+- Destination preview inspected, headings, numbering, and references checked:
+- Resume from this artifact or command; completed checks; remaining choice and its owner:
