@@ -8,7 +8,7 @@ Inside one approved task, an agent may repeat:
 
 ```text
 implement or analyze
-→ run the specified checks
+→ run the agreed comparisons, direct controls, and confirmation
 → observe saved outputs
 → repair mechanical failures
 → re-run the checks
@@ -43,7 +43,21 @@ A substantive task is ready only when `work/ACTIVE_TASK.md` states:
 - completion and stop conditions;
 - the decision reserved for the human.
 
-If a required scientific choice is missing, prepare the missing choice for review instead of inventing it.
+Use the request itself as the authority when completing the active record. Include the controls and confirmation already requested in the task. Reserve the detour budget for extra questions. If a choice would change the target, allowed data, budget, or claim, take that choice back to the researcher and continue independent work.
+
+### Follow one observation through to a decision
+
+1. Identify a specific observation from the relevant model or measurement. Name the unit, fitted version, model quantity, and independently observed reference for that unit. For a new paper section, start from the result its reader has actually seen.
+2. Write down two plausible explanations and the different outcomes each predicts under one direct control. A within-unit or matched comparison works when it preserves the competing explanation while changing the proposed cause. For interacting factors, compare each change from a common baseline, then cross the factors and estimate the difference of those changes.
+3. Identify where choices were made. Before examining confirmation data, record the chosen input, comparison, endpoint, direction, unit of generalization, and a versioned reference. A claim about new instruments and new items requires both to be absent from selection and fitting. Log overlap or unavailable coverage.
+4. Run the authorized comparisons through confirmation, including a disappointing observation. Report effect size and uncertainty at the unit the claim concerns. If confirmation changes the working hypothesis, preserve that result and name the fresh evidence the revised claim would need.
+5. Recommend retention within the supported conditions, a discriminating diagnostic for an unexpected failure, or retirement when the original rationale predicts the failure. Where the comparison cannot adjudicate, identify the measurement that would do so. Complete it when already authorized and available.
+
+See the [worked model comparison](../examples/model-check.md) for an observation, competing explanations, a swap, paired changes, and a scoped decision.
+
+### Resume a run from evidence
+
+Use the project-approved location for each activity, including preflight and plotting. Record the expected units and outputs before launch. After interruption, reconcile the expected inventory with readable, valid results. Check the version, configuration, split, and completion signal of saved work. Retry only missing or invalid units where the implementation supports safe resumption. Preserve failed attempts, prevent double counting, and check the final denominator. A completed job with missing outputs still needs reconciliation.
 
 ## Handling discoveries without losing the original task
 

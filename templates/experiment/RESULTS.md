@@ -13,6 +13,7 @@ State the result in ordinary language before listing metrics.
 - Commands:
 - Completed repetitions:
 - Failed or skipped work:
+- Expected versus verified units and outputs, including missing, retried, or duplicate units:
 
 ## Verification evidence
 
@@ -23,11 +24,11 @@ State the result in ordinary language before listing metrics.
 
 ## Results
 
-State sample unit, denominator, subset, repetitions, and averaging for every reported number.
+State sample unit, denominator, subset, repetitions, and averaging for every reported number. Link the rule fixed before confirmation. Identify data used to make choices and data used for confirmation, including any overlap. Give effect size and uncertainty for the claimed unit. Label training-seed variation, between-unit variation, and sampling uncertainty separately when relevant.
 
 ## Actual predictions or observations
 
-Report interpretable counts or examples at the permitted level of disclosure, not metrics alone.
+For comparable units, report baseline and candidate counts on the same denominator, paired gains and losses, and how missing labels changed coverage. Distinguish which option ranked first, which class the model predicted, and which outcome was observed. For a mechanism, record the two measured associations and the direct control separately.
 
 ## Interpretation
 

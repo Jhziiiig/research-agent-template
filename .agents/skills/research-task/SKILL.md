@@ -5,7 +5,7 @@ description: Execute or resume one approved research task with bounded diagnosti
 
 # Run One Research Task
 
-Read `PROJECT.md`, `memory/CURRENT.md`, `work/ACTIVE_TASK.md`, the linked plan section, and only the evidence needed for the active task. If the task is not approved or lacks a necessary scientific choice, prepare the missing choice and stop.
+Read `PROJECT.md`, `memory/CURRENT.md`, `work/ACTIVE_TASK.md`, the linked plan section, and only the evidence needed for the active task. Capture the user's current authorization in the active record. Complete the controls, confirmation, and repairs it covers. Escalate a missing scientific decision only for work that depends on it. For manuscript work, read `workflow/PAPER_WRITING.md` and the project author's guide.
 
 Follow `workflow/OPERATING_MODEL.md` and the active task exactly:
 
